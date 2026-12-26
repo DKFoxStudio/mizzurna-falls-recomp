@@ -36,6 +36,15 @@
 
 When updating to a newer version, extract it into a new folder and copy your `data/` folder over — no need to select the disc and BIOS again.
 
+### Which disc and BIOS?
+
+Version 1.0 was developed and tested with:
+
+- **Game disc:** the Japanese release (**SLPS-01783**) with the **English fan translation** applied — this is the version shown in the trailer and screenshots, with English dialogue.
+- **BIOS:** the **American PlayStation BIOS (SCPH-1001)**.
+
+The original pure Japanese disc (same serial, SLPS-01783) is expected to work as well, since the executable structure is the same — but it has not been tested yet in this version, and dialogue would be in Japanese. Other BIOS versions are also untested; SCPH-1001 is the recommended one for now.
+
 ## 🗺️ Roadmap
 
 Version 1.0 is the beginning. Planned for upcoming releases:
