@@ -40,7 +40,7 @@ When updating to a newer version, extract it into a new folder and copy your `da
 
 Version 1.0 was developed and tested with:
 
-- **Game disc:** the Japanese release (**SLPS-01783**) with the **English fan translation** applied — this is the version shown in the trailer and screenshots, with English dialogue.
+- **Game disc:** the Japanese release (**SLPS-01783**) with a pre-existing **English fan translation** applied — this is the version shown in the trailer and screenshots, with English dialogue. **That English translation was not made by this project's author**; it is an earlier fan translation by other people, and all credit for it belongs to them. The translations planned by this project (Brazilian Portuguese, Spanish, and Japanese) are still to come.
 - **BIOS:** the **American PlayStation BIOS (SCPH-1001)**.
 
 The original pure Japanese disc (same serial, SLPS-01783) is expected to work as well, since the executable structure is the same — but it has not been tested yet in this version, and dialogue would be in Japanese. Other BIOS versions are also untested; SCPH-1001 is the recommended one for now.
