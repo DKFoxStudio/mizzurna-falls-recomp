@@ -94,6 +94,32 @@ Other dumps or BIOS versions have not been tested and are not guaranteed to work
 - New menu artwork, logo, background, and icon by the project author
 - *Mizzurna Falls* is a trademark of its respective owners. This is a non-commercial fan project, not affiliated with or endorsed by Human Entertainment or any rights holder. This repository contains only recompilation code and tools — **no game data, disc images, or BIOS files are distributed here**.
 
+## 📸 Screenshots
+
+### English
+
+<img src="screenshots/in01.jpg" width="49%"> <img src="screenshots/in02.jpg" width="49%">
+<img src="screenshots/in03.jpg" width="49%"> <img src="screenshots/in04.jpg" width="49%">
+<img src="screenshots/in05.jpg" width="49%"> <img src="screenshots/in06.jpg" width="49%">
+
+### Português
+
+<img src="screenshots/pt01.jpg" width="49%"> <img src="screenshots/pt02.jpg" width="49%">
+<img src="screenshots/pt03.jpg" width="49%"> <img src="screenshots/pt04.jpg" width="49%">
+<img src="screenshots/pt05.jpg" width="49%"> <img src="screenshots/pt06.jpg" width="49%">
+
+### Español
+
+<img src="screenshots/s01.jpg" width="49%"> <img src="screenshots/s02.jpg" width="49%">
+<img src="screenshots/s03.jpg" width="49%"> <img src="screenshots/s04.jpg" width="49%">
+<img src="screenshots/s05.jpg" width="49%"> <img src="screenshots/s06.jpg" width="49%">
+
+### 日本語
+
+<img src="screenshots/ja01.jpg" width="49%"> <img src="screenshots/ja02.jpg" width="49%">
+<img src="screenshots/ja03.jpg" width="49%"> <img src="screenshots/ja04.jpg" width="49%">
+<img src="screenshots/ja06.jpg" width="49%">
+
 ---
 
 *December 25. A quiet town under the snow. Somebody is missing. Welcome back to Mizzurna Falls.* ❄️
