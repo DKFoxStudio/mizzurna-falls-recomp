@@ -65,7 +65,7 @@ Your saves are kept separately in `Documents\Games\Mizzurna Falls Christmas Edit
 
 ## 💿 Tested disc and BIOS
 
-- **Disc:** Japanese release **SLPS-01783** as CUE/BIN — **both** the pure Japanese disc **and** the same disc carrying the English fan translation (see Credits) are accepted. Use a separate folder/`data` for each disc; do not reuse a `data/game.data` created from the other disc.
+- **Disc:** Japanese release **SLPS-01783** carrying the English fan translation (see Credits), as CUE/BIN — **only** this version works for now; the pure Japanese disc does **not** work yet
 - **BIOS:** American **SCPH-1001**
 
 Other dumps or BIOS versions have not been tested and are not guaranteed to work.
@@ -79,7 +79,7 @@ Other dumps or BIOS versions have not been tested and are not guaranteed to work
 
 ## ⚠️ Known limitations (Version 2)
 
-- Only the tested discs (SLPS-01783, pure Japanese or with the English fan translation) and BIOS (SCPH-1001) are guaranteed; other dumps/BIOS may not work
+- Only the tested disc (SLPS-01783 with the English fan translation — the pure Japanese disc does not work yet) and the American BIOS (SCPH-1001) are guaranteed; other dumps/BIOS may not work
 - The city uses the **original rendering** by default; complete city rendering is still on the roadmap
 - Only the **prologue** is remastered so far; the other cutscenes are still the original videos
 - The Japanese text is our translation **from English**, not the original Japanese script, and has not had a full literary review
