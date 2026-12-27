@@ -2,30 +2,57 @@
   <img src="banner.png" alt="Mizzurna Falls Recomp — Native PC Port" width="100%">
 </p>
 
-# Mizzurna Falls Recomp — Christmas Edition
+# Mizzurna Falls Christmas Edition v2
 
 *A native PC recompilation of the 1998 PlayStation classic — released on Christmas Day, because that is where the story begins.*
 
-> **Released on December 25, 2026 — a Christmas special.** 🎄❄️
-> In *Mizzurna Falls*, the story itself takes place on December 25: a snowbound small town, a missing girl, and one Christmas Day to uncover the truth. This first version was released on that very date, as a tribute to the game's setting.
+> **Version 1.0 was released on December 25, 2026 — a Christmas special.** 🎄❄️
+> In *Mizzurna Falls*, the story itself takes place on December 25: a snowbound small town, a missing girl, and one Christmas Day to uncover the truth.
+>
+> **Version 2** is the big language and presentation update: the whole game in four languages, a modern pause menu, a remastered prologue, and a long list of polish fixes.
 
-**Mizzurna Falls Recomp — Christmas Edition** is a static recompilation (recomp) of *Mizzurna Falls* (PlayStation, 1998, Human Entertainment) that runs natively on PC — no emulator required — with modern presentation, quality-of-life improvements, and a brand-new menu, while keeping the original game intact underneath.
+**Mizzurna Falls Christmas Edition** is a static recompilation (recomp) of *Mizzurna Falls* (PlayStation, 1998, Human Entertainment) that runs natively on PC — no emulator required — with modern presentation and quality-of-life improvements, while keeping the original game intact underneath.
 
 > ⚠️ **You need your own copy of the game.** This project does **not** include the game disc, the PlayStation BIOS, or any original game data. You must supply your own legally obtained disc image (`.bin`/`.cue`) and BIOS file.
 
 ---
 
-## ✨ What's in Version 1.0
+## ✨ What's new in Version 2
 
-- **New HD title menu** in the style of the game — real rendered lettering (no more pixelated painted text), new full-screen background artwork and logo, smooth logo rise animation, and a clean four-item menu: **NEW GAME / LOAD GAME / OPTIONS / EXIT**
-- **OPTIONS menu** with language selection (English / Português — interface ready, dialogue translation on the roadmap), render mode, vibration toggle, and back
-- **True 16:9 widescreen**, filling the screen without stretching the image
-- **High internal resolution** with antialiasing and stable 3D geometry (PGXP) — no classic PS1 polygon wobble
-- **Analog stick movement** fully working, alongside the D-pad
+### 🌍 Four languages, the whole game
+
+- **English, Português (Brazilian Portuguese), Español, and 日本語 (Japanese)** — selectable in-game at **OPTIONS → LANGUAGE**
+- **9,370 dialogue/system messages + 105 MDT texts per language**, covering the whole game, not just the menus
+- All in-game text rendered in a clean HD font in every language
+- The language can also be changed from the pause menu (◀ ▶ selectors), without leaving the game
+
+### 🎬 Presentation
+
+- **Remastered HD prologue** with subtitles in all four languages
+- **DK Fox → Human Entertainment logo sequence** at boot, with matching timing and fade
+- **HD title menu** — real rendered lettering, full-screen background artwork and logo, and a clean four-item menu: **NEW GAME / LOAD GAME / OPTIONS / EXIT**, with **PRESS START** in the same large menu font
+- Title-menu navigation reworked so moving through the menu no longer stutters
+- **Accept/back sounds** in the title menu, OPTIONS, and the pause menu, using the game's own menu sounds
+- **True 16:9 widescreen** in gameplay, filling the screen without stretching the image; menus and videos keep their correct proportions
+- **High internal resolution** with **FXAA HQ anti-aliasing** and stable 3D geometry (PGXP) — no classic PS1 polygon wobble
+- **Original camera** and **original city rendering by default**, faithful to the 1998 game (city rendering can be switched with the ◀ ▶ selector in the pause menu)
+
+### ⏸️ Modern pause menu
+
+Press **Start** during gameplay for a modern pause menu that freezes the game and the music:
+
+- **OPÇÕES / VOLTAR AO MENU / SAIR** (Options / Back to Menu / Exit — shown in the selected language)
+- ◀ ▶ selectors for language and city rendering, right inside the pause menu
+- **Back to Menu** returns to the PRESS START screen without closing the game
+- Confirm/cancel sounds matching the title menu
+
+### 💾 Saves and controls
+
+- **Saves live in your Documents folder**: `Documents\Games\Mizzurna Falls Christmas Edition\Save`, with save states in the `Save States` subfolder — updating the game folder never erases your progress
+- **Modern keyboard controls**: **WASD** to move, **F** to accept/confirm, **Shift** to cancel/go back
+- **Analog stick movement** fully working, alongside the D-pad; controller recommended
 - **`data/` folder with a single game file**: on first launch you point the launcher to your disc and BIOS once; they are merged into one exclusive `data/game.data` file used by the recomp from then on
 - **Direct game executable** (`MizzurnaFalls.exe`) that boots straight into the game, like a regular PC title — the launcher remains available for settings
-- **Original city rendering by default** — faithful to the 1998 game; an enhanced render mode is available as an option (OPTIONS → RENDER) and is still experimental
-- Skippable boot logos, sharp dialogue text, and a launcher themed to match the game
 
 ## 🕹️ How to play
 
@@ -34,36 +61,35 @@
 3. Open the launcher once and select your own game disc (`.bin`/`.cue`) and your PlayStation BIOS — this creates `data/game.data`.
 4. From then on, just run **`MizzurnaFalls.exe`** and play.
 
-When updating to a newer version, extract it into a new folder and copy your `data/` folder over — no need to select the disc and BIOS again.
+Your saves are kept separately in `Documents\Games\Mizzurna Falls Christmas Edition\Save`, so they survive updates.
 
-### Which disc and BIOS?
+## 💿 Tested disc and BIOS
 
-Version 1.0 was developed and tested with:
+- **Disc:** Japanese release **SLPS-01783**, carrying the English fan translation (see Credits), as CUE/BIN
+- **BIOS:** American **SCPH-1001**
 
-- **Game disc:** the Japanese release (**SLPS-01783**) with a pre-existing **English fan translation** applied — this is the version shown in the trailer and screenshots, with English dialogue. **That English translation was not made by this project's author**; it is an earlier fan translation by other people, and all credit for it belongs to them. The translations planned by this project (Brazilian Portuguese, Spanish, and Japanese) are still to come.
-- **BIOS:** the **American PlayStation BIOS (SCPH-1001)**.
-
-The original pure Japanese disc (same serial, SLPS-01783) is expected to work as well, since the executable structure is the same — but it has not been tested yet in this version, and dialogue would be in Japanese. Other BIOS versions are also untested; SCPH-1001 is the recommended one for now.
+Other dumps or BIOS versions have not been tested and are not guaranteed to work.
 
 ## 🗺️ Roadmap
 
-Version 1.0 is the beginning. Planned for upcoming releases:
-
 - **Complete city rendering** — draw the whole town scenery at once, beyond the original draw distance
-- **Remastered cutscenes** — 1080p remastered FMVs packaged inside the game, with a toggle
-- **Gameplay and graphics improvements** — continued polish across the whole experience
-- **Full translations** — Brazilian Portuguese 🇧🇷, Spanish 🇪🇸, and Japanese 🇯🇵, selectable from the OPTIONS language menu
+- **Remastered cutscenes** — the remaining FMVs remastered like the prologue
 - **In-game recomp options** — launcher settings available inside the game's OPTIONS screen
-- **Free camera** — orbit the camera with the right stick to see the character's face, with a toggle back to the original camera
+- Continued gameplay and graphics polish
 
-## ⚠️ Known limitations (Version 1.0)
+## ⚠️ Known limitations (Version 2)
 
-- The city uses the **original rendering** by default; the enhanced mode is optional and experimental
-- Dialogue is still in English — full translations are on the roadmap above
-- The title menu may feel slightly slow on some systems at very high internal resolutions
+- Only the tested disc (SLPS-01783 with the English fan translation) and BIOS (SCPH-1001) are guaranteed; other dumps/BIOS may not work
+- The city uses the **original rendering** by default; complete city rendering is still on the roadmap
+- Only the **prologue** is remastered so far; the other cutscenes are still the original videos
+- The Japanese text is our translation **from the English fan translation**, not the original Japanese script, and has not had a full literary review
+- If a session starts directly in gameplay from a save state without passing through the title screen, the pause-menu sounds may be silent in that session
 
 ## 🙏 Credits and license
 
+- **English fan translation** (the text on the tested disc): by **Cirosan and nikita600**, based on the script by **Resident Evie**. This translation is **not** by the author of this recomp — all credit to them.
+- **Brazilian Portuguese and Spanish translations**: by the project author (Marcos Ferreira / DK Fox Studio).
+- **Japanese translation**: translated by this project from the English fan translation — it is **not** the original Japanese script.
 - Built on the public **psxrecomp** framework and the **mizzurna-falls-recomp** project scaffold by Alexbeav and contributors, under the **PolyForm Noncommercial License 1.0.0** (see `LICENSE` and `THIRD_PARTY_NOTICES.md` in this repository)
 - The `recomp-ui` launcher component is MIT-licensed
 - New menu artwork, logo, background, and icon by the project author
