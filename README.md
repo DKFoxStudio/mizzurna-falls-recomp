@@ -49,7 +49,7 @@ Press **Start** during gameplay for a modern pause menu that freezes the game an
 ### 💾 Saves and controls
 
 - **Saves live in your Documents folder**: `Documents\Games\Mizzurna Falls Christmas Edition\Save`, with save states in the `Save States` subfolder — updating the game folder never erases your progress
-- **Modern keyboard controls**: **WASD** to move, **F** to accept/confirm, **Shift** to cancel/go back
+- **Modern keyboard controls**: **WASD** to move, **F** to accept/confirm (Circle), **C** to examine (Square), **Shift** to cancel/go back
 - **Analog stick movement** fully working, alongside the D-pad; controller recommended
 - **`data/` folder with a single game file**: on first launch you point the launcher to your disc and BIOS once; they are merged into one exclusive `data/game.data` file used by the recomp from then on
 - **Direct game executable** (`MizzurnaFalls.exe`) that boots straight into the game, like a regular PC title — the launcher remains available for settings
@@ -65,7 +65,7 @@ Your saves are kept separately in `Documents\Games\Mizzurna Falls Christmas Edit
 
 ## 💿 Tested disc and BIOS
 
-- **Disc:** Japanese release **SLPS-01783**, carrying the English fan translation (see Credits), as CUE/BIN
+- **Disc:** Japanese release **SLPS-01783** as CUE/BIN — **both** the pure Japanese disc **and** the same disc carrying the English fan translation (see Credits) are accepted. Use a separate folder/`data` for each disc; do not reuse a `data/game.data` created from the other disc.
 - **BIOS:** American **SCPH-1001**
 
 Other dumps or BIOS versions have not been tested and are not guaranteed to work.
@@ -79,17 +79,16 @@ Other dumps or BIOS versions have not been tested and are not guaranteed to work
 
 ## ⚠️ Known limitations (Version 2)
 
-- Only the tested disc (SLPS-01783 with the English fan translation) and BIOS (SCPH-1001) are guaranteed; other dumps/BIOS may not work
+- Only the tested discs (SLPS-01783, pure Japanese or with the English fan translation) and BIOS (SCPH-1001) are guaranteed; other dumps/BIOS may not work
 - The city uses the **original rendering** by default; complete city rendering is still on the roadmap
 - Only the **prologue** is remastered so far; the other cutscenes are still the original videos
-- The Japanese text is our translation **from the English fan translation**, not the original Japanese script, and has not had a full literary review
+- The Japanese text is our translation **from English**, not the original Japanese script, and has not had a full literary review
 - If a session starts directly in gameplay from a save state without passing through the title screen, the pause-menu sounds may be silent in that session
 
 ## 🙏 Credits and license
 
-- **English fan translation** (the text on the tested disc): by **Cirosan and nikita600**, based on the script by **Resident Evie**. This translation is **not** by the author of this recomp — all credit to them.
-- **Brazilian Portuguese and Spanish translations**: by the project author (Marcos Ferreira / DK Fox Studio).
-- **Japanese translation**: translated by this project from the English fan translation — it is **not** the original Japanese script.
+- **Portuguese, Spanish and Japanese translations**: by **DK Fox** (Marcos Ferreira / DK Fox Studio), based on the English translation. The Japanese text was translated from English — it is **not** the original Japanese script.
+- **English fan translation** (on the translated disc): by **Cirosan and nikita600**, based on the script by **Resident Evie**. This translation is **not** by DK Fox / the author of this recomp — all credit to them.
 - Built on the public **psxrecomp** framework and the **mizzurna-falls-recomp** project scaffold by Alexbeav and contributors, under the **PolyForm Noncommercial License 1.0.0** (see `LICENSE` and `THIRD_PARTY_NOTICES.md` in this repository)
 - The `recomp-ui` launcher component is MIT-licensed
 - New menu artwork, logo, background, and icon by the project author
