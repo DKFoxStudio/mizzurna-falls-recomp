@@ -23,7 +23,7 @@
 
 - **English, Português (Brazilian Portuguese), Español, and 日本語 (Japanese)** — selectable in-game at **OPTIONS → LANGUAGE**
 - **9,370 dialogue/system messages + 105 MDT texts per language**, covering the whole game, not just the menus
-- All in-game text rendered in a clean HD font in every language
+- **New clean HD dialogue font** — the old pixelated dialogue font was replaced with a new clean HD font, clean and sharp in every language
 - The language can also be changed from the pause menu (◀ ▶ selectors), without leaving the game
 
 ### 🎬 Presentation
